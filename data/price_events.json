@@ -25,5 +25,554 @@
   "old": 0.0525,
   "new": 0.075,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-4",
+  "field": "price_in_per_1m",
+  "old": 3.3,
+  "new": 3.375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-4",
+  "field": "price_out_per_1m",
+  "old": 19.8,
+  "new": 20.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.33,
+  "new": 0.3375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-luna",
+  "field": "price_in_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-luna",
+  "field": "price_out_per_1m",
+  "old": 1.584,
+  "new": 1.62,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-luna",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0264,
+  "new": 0.027,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-terra",
+  "field": "price_in_per_1m",
+  "old": 2.64,
+  "new": 2.7,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-terra",
+  "field": "price_out_per_1m",
+  "old": 15.84,
+  "new": 16.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-east-1-openai-gpt-5-6-terra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-4",
+  "field": "price_in_per_1m",
+  "old": 3.3,
+  "new": 3.375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-4",
+  "field": "price_out_per_1m",
+  "old": 19.8,
+  "new": 20.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.4",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.33,
+  "new": 0.3375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-luna",
+  "field": "price_in_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-luna",
+  "field": "price_out_per_1m",
+  "old": 1.584,
+  "new": 1.62,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-luna",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0264,
+  "new": 0.027,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-terra",
+  "field": "price_in_per_1m",
+  "old": 2.64,
+  "new": 2.7,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-terra",
+  "field": "price_out_per_1m",
+  "old": 15.84,
+  "new": 16.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra",
+  "slug": "bedrock-mantle-us-gov-west-1-openai-gpt-5-6-terra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "daybreak-blue-latest",
+  "slug": "daybreak-blue-latest",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "daybreak-blue-latest",
+  "slug": "daybreak-blue-latest",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "daybreak-blue-latest",
+  "slug": "daybreak-blue-latest",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-argon",
+  "slug": "gemini-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-argon",
+  "slug": "gemini-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-argon",
+  "slug": "gemini-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-carbon",
+  "slug": "gemini-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-carbon",
+  "slug": "gemini-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gemini/gemini-4-carbon",
+  "slug": "gemini-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "github_copilot/gemini-4-carbon",
+  "slug": "github-copilot-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "github_copilot/gemini-4-carbon",
+  "slug": "github-copilot-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "github_copilot/gemini-4-carbon",
+  "slug": "github-copilot-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6",
+  "slug": "gpt-5-6",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6",
+  "slug": "gpt-5-6",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6",
+  "slug": "gpt-5-6",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6-sol",
+  "slug": "gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6-sol",
+  "slug": "gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-5.6-sol",
+  "slug": "gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-daybreak-blue-latest",
+  "slug": "gpt-daybreak-blue-latest",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-daybreak-blue-latest",
+  "slug": "gpt-daybreak-blue-latest",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "gpt-daybreak-blue-latest",
+  "slug": "gpt-daybreak-blue-latest",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "mistral/voxtral-small-2507",
+  "slug": "mistral-voxtral-small-2507",
+  "field": "price_out_per_1m",
+  "old": 0.4,
+  "new": 0.3,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "mistral/voxtral-small-latest",
+  "slug": "mistral-voxtral-small-latest",
+  "field": "price_out_per_1m",
+  "old": 0.4,
+  "new": 0.3,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "opencode_go/gemini-4-argon",
+  "slug": "opencode-go-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "opencode_go/gemini-4-argon",
+  "slug": "opencode-go-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "opencode_go/gemini-4-argon",
+  "slug": "opencode-go-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "replicate/google/gemini-4-carbon",
+  "slug": "replicate-google-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "replicate/google/gemini-4-carbon",
+  "slug": "replicate-google-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.4",
+  "slug": "us-gov-openai-gpt-5-4",
+  "field": "price_in_per_1m",
+  "old": 3.3,
+  "new": 3.375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.4",
+  "slug": "us-gov-openai-gpt-5-4",
+  "field": "price_out_per_1m",
+  "old": 19.8,
+  "new": 20.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.4",
+  "slug": "us-gov-openai-gpt-5-4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.33,
+  "new": 0.3375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-luna",
+  "slug": "us-gov-openai-gpt-5-6-luna",
+  "field": "price_in_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-luna",
+  "slug": "us-gov-openai-gpt-5-6-luna",
+  "field": "price_out_per_1m",
+  "old": 1.584,
+  "new": 1.62,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-luna",
+  "slug": "us-gov-openai-gpt-5-6-luna",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0264,
+  "new": 0.027,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-terra",
+  "slug": "us-gov-openai-gpt-5-6-terra",
+  "field": "price_in_per_1m",
+  "old": 2.64,
+  "new": 2.7,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-terra",
+  "slug": "us-gov-openai-gpt-5-6-terra",
+  "field": "price_out_per_1m",
+  "old": 15.84,
+  "new": 16.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "us-gov.openai.gpt-5.6-terra",
+  "slug": "us-gov-openai-gpt-5-6-terra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.264,
+  "new": 0.27,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-argon",
+  "slug": "vertex-ai-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-argon",
+  "slug": "vertex-ai-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-argon",
+  "slug": "vertex-ai-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-carbon",
+  "slug": "vertex-ai-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-carbon",
+  "slug": "vertex-ai-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-01",
+  "model_id": "vertex_ai/gemini-4-carbon",
+  "slug": "vertex-ai-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
  }
 ]
