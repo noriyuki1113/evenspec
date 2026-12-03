@@ -574,5 +574,230 @@
   "old": 0.1,
   "new": 0.2,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-argon",
+  "slug": "databricks-databricks-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.49998,
+  "new": 5.00003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-argon",
+  "slug": "databricks-databricks-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 12.49997,
+  "new": 25.00001,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-argon",
+  "slug": "databricks-databricks-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.12502,
+  "new": 0.24997,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-carbon",
+  "slug": "databricks-databricks-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.49998,
+  "new": 5.00003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-carbon",
+  "slug": "databricks-databricks-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 12.49997,
+  "new": 25.00001,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gemini-4-carbon",
+  "slug": "databricks-databricks-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.12502,
+  "new": 0.24997,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gpt-5-6-sol",
+  "slug": "databricks-databricks-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.00001,
+  "new": 5.00003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gpt-5-6-sol",
+  "slug": "databricks-databricks-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 19.99998,
+  "new": 29.99997,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/databricks-gpt-5-6-sol",
+  "slug": "databricks-databricks-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.39998,
+  "new": 0.50001,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-carbon",
+  "slug": "databricks-system-ai-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.49998,
+  "new": 5.00003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-carbon",
+  "slug": "databricks-system-ai-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 12.49997,
+  "new": 25.00001,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-carbon",
+  "slug": "databricks-system-ai-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.12502,
+  "new": 0.24997,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-neon",
+  "slug": "databricks-system-ai-gemini-4-neon",
+  "field": "price_in_per_1m",
+  "old": 3.0,
+  "new": 3.74997,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-neon",
+  "slug": "databricks-system-ai-gemini-4-neon",
+  "field": "price_out_per_1m",
+  "old": 15.0,
+  "new": 18.74999,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "databricks/system.ai.gemini-4-neon",
+  "slug": "databricks-system-ai-gemini-4-neon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.15,
+  "new": 0.18753,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
+  "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3-spot",
+  "field": "price_in_per_1m",
+  "old": 2.1,
+  "new": 1.5,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
+  "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3-spot",
+  "field": "price_out_per_1m",
+  "old": 10.5,
+  "new": 7.5,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/kimi-k3-spot",
+  "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3-spot",
+  "field": "price_cache_read_per_1m",
+  "old": 0.21,
+  "new": 0.15,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "github_copilot/gemini-4-argon",
+  "slug": "github-copilot-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "github_copilot/gemini-4-argon",
+  "slug": "github-copilot-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "github_copilot/gemini-4-argon",
+  "slug": "github-copilot-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "groq/openai/gpt-oss-120b",
+  "slug": "groq-openai-gpt-oss-120b",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.33,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "groq/openai/gpt-oss-120b",
+  "slug": "groq-openai-gpt-oss-120b",
+  "field": "price_out_per_1m",
+  "old": 0.6,
+  "new": 0.71,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "groq/openai/gpt-oss-120b",
+  "slug": "groq-openai-gpt-oss-120b",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.165,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-03",
+  "model_id": "qwen.qwen3-next-80b-a3b",
+  "slug": "qwen-qwen3-next-80b-a3b",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.14,
+  "direction": "drop"
  }
 ]
