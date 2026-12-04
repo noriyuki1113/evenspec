@@ -799,5 +799,203 @@
   "old": 0.15,
   "new": 0.14,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "bedrock_mantle/openai.gpt-5.6-sol",
+  "slug": "bedrock-mantle-openai-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.4,
+  "new": 5.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "bedrock_mantle/openai.gpt-5.6-sol",
+  "slug": "bedrock-mantle-openai-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 22.0,
+  "new": 33.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "bedrock_mantle/openai.gpt-5.6-sol",
+  "slug": "bedrock-mantle-openai-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.44,
+  "new": 0.55,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-6",
+  "slug": "databricks-databricks-grok-4-6",
+  "field": "price_in_per_1m",
+  "old": 2.49998,
+  "new": 1.99998,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-6",
+  "slug": "databricks-databricks-grok-4-6",
+  "field": "price_out_per_1m",
+  "old": 7.50001,
+  "new": 6.00001,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-6",
+  "slug": "databricks-databricks-grok-4-6",
+  "field": "price_cache_read_per_1m",
+  "old": 0.62503,
+  "new": 0.50002,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-7",
+  "slug": "databricks-databricks-grok-4-7",
+  "field": "price_in_per_1m",
+  "old": 2.49998,
+  "new": 1.99998,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-7",
+  "slug": "databricks-databricks-grok-4-7",
+  "field": "price_out_per_1m",
+  "old": 7.50001,
+  "new": 6.00001,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "databricks/databricks-grok-4-7",
+  "slug": "databricks-databricks-grok-4-7",
+  "field": "price_cache_read_per_1m",
+  "old": 0.62503,
+  "new": 0.50002,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "global.openai.gpt-5.6-sol",
+  "slug": "global-openai-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "global.openai.gpt-5.6-sol",
+  "slug": "global-openai-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "global.openai.gpt-5.6-sol",
+  "slug": "global-openai-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-argon",
+  "slug": "perplexity-google-gemini-4-argon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-argon",
+  "slug": "perplexity-google-gemini-4-argon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-argon",
+  "slug": "perplexity-google-gemini-4-argon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-carbon",
+  "slug": "perplexity-google-gemini-4-carbon",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-carbon",
+  "slug": "perplexity-google-gemini-4-carbon",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 20.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "perplexity/google/gemini-4-carbon",
+  "slug": "perplexity-google-gemini-4-carbon",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "us.openai.gpt-5.6-sol",
+  "slug": "us-openai-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.4,
+  "new": 5.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "us.openai.gpt-5.6-sol",
+  "slug": "us-openai-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 22.0,
+  "new": 33.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "us.openai.gpt-5.6-sol",
+  "slug": "us-openai-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.44,
+  "new": 0.55,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-04",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4.1-Flash",
+  "slug": "wandb-deepseek-ai-deepseek-v4-1-flash",
+  "field": "price_out_per_1m",
+  "old": 0.65,
+  "new": 0.59,
+  "direction": "drop"
  }
 ]
