@@ -997,5 +997,68 @@
   "old": 0.65,
   "new": 0.59,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "baseten/zai-org/GLM-5.4",
+  "slug": "baseten-zai-org-glm-5-4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.14,
+  "new": 0.18,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-20b",
+  "slug": "groq-openai-gpt-oss-20b",
+  "field": "price_in_per_1m",
+  "old": 0.075,
+  "new": 0.17,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-20b",
+  "slug": "groq-openai-gpt-oss-20b",
+  "field": "price_out_per_1m",
+  "old": 0.3,
+  "new": 0.36,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-20b",
+  "slug": "groq-openai-gpt-oss-20b",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0375,
+  "new": 0.09,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-safeguard-20b",
+  "slug": "groq-openai-gpt-oss-safeguard-20b",
+  "field": "price_in_per_1m",
+  "old": 0.075,
+  "new": 0.17,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-safeguard-20b",
+  "slug": "groq-openai-gpt-oss-safeguard-20b",
+  "field": "price_out_per_1m",
+  "old": 0.3,
+  "new": 0.36,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-05",
+  "model_id": "groq/openai/gpt-oss-safeguard-20b",
+  "slug": "groq-openai-gpt-oss-safeguard-20b",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0375,
+  "new": 0.09,
+  "direction": "increase"
  }
 ]
