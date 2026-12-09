@@ -1060,5 +1060,347 @@
   "old": 0.0375,
   "new": 0.09,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "dashscope/deepseek-v4-flash-0731",
+  "slug": "dashscope-deepseek-v4-flash-0731",
+  "field": "price_in_per_1m",
+  "old": 0.2,
+  "new": 0.44,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "dashscope/deepseek-v4-flash-0731",
+  "slug": "dashscope-deepseek-v4-flash-0731",
+  "field": "price_out_per_1m",
+  "old": 0.4,
+  "new": 1.32,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "dashscope/deepseek-v4-flash-0731",
+  "slug": "dashscope-deepseek-v4-flash-0731",
+  "field": "price_cache_read_per_1m",
+  "old": 0.04,
+  "new": 0.044,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity/openai/gpt-5.6-sol",
+  "slug": "perplexity-openai-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity/openai/gpt-5.6-sol",
+  "slug": "perplexity-openai-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity/openai/gpt-5.6-sol",
+  "slug": "perplexity-openai-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/openai/gpt-5.6-sol",
+  "slug": "perplexity-orchestrator-openai-gpt-5-6-sol",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 5.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/openai/gpt-5.6-sol",
+  "slug": "perplexity-orchestrator-openai-gpt-5-6-sol",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 30.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/openai/gpt-5.6-sol",
+  "slug": "perplexity-orchestrator-openai-gpt-5-6-sol",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+  "slug": "perplexity-orchestrator-perplexity-glm-5-3-flash",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+  "slug": "perplexity-orchestrator-perplexity-glm-5-3-flash",
+  "field": "price_out_per_1m",
+  "old": 0.5,
+  "new": 0.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+  "slug": "perplexity-orchestrator-perplexity-glm-5-3-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.03,
+  "new": 0.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/deepseek-v4-flash-0731",
+  "slug": "qwen-ai-platform-deepseek-v4-flash-0731",
+  "field": "price_in_per_1m",
+  "old": 0.2,
+  "new": 0.424,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/deepseek-v4-flash-0731",
+  "slug": "qwen-ai-platform-deepseek-v4-flash-0731",
+  "field": "price_out_per_1m",
+  "old": 0.4,
+  "new": 1.272,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/deepseek-v4-flash-0731",
+  "slug": "qwen-ai-platform-deepseek-v4-flash-0731",
+  "field": "price_cache_read_per_1m",
+  "old": 0.04,
+  "new": 0.0424,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/glm-5.2",
+  "slug": "qwen-ai-platform-glm-5-2",
+  "field": "price_in_per_1m",
+  "old": 1.4,
+  "new": 1.1,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/glm-5.2",
+  "slug": "qwen-ai-platform-glm-5-2",
+  "field": "price_out_per_1m",
+  "old": 4.4,
+  "new": 3.851,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/glm-5.2",
+  "slug": "qwen-ai-platform-glm-5-2",
+  "field": "price_cache_read_per_1m",
+  "old": 0.28,
+  "new": 0.275,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/kimi-k2.7-code",
+  "slug": "qwen-ai-platform-kimi-k2-7-code",
+  "field": "price_in_per_1m",
+  "old": 0.95,
+  "new": 0.894,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/kimi-k2.7-code",
+  "slug": "qwen-ai-platform-kimi-k2-7-code",
+  "field": "price_out_per_1m",
+  "old": 4.0,
+  "new": 3.713,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/kimi-k2.7-code",
+  "slug": "qwen-ai-platform-kimi-k2-7-code",
+  "field": "price_cache_read_per_1m",
+  "old": 0.19,
+  "new": 0.1788,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-max",
+  "slug": "qwen-ai-platform-qwen-max",
+  "field": "price_in_per_1m",
+  "old": 1.6,
+  "new": 0.345,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-max",
+  "slug": "qwen-ai-platform-qwen-max",
+  "field": "price_out_per_1m",
+  "old": 6.4,
+  "new": 1.377,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-01-25",
+  "slug": "qwen-ai-platform-qwen-plus-2025-01-25",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.115,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-01-25",
+  "slug": "qwen-ai-platform-qwen-plus-2025-01-25",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 0.287,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-04-28",
+  "slug": "qwen-ai-platform-qwen-plus-2025-04-28",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.115,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-04-28",
+  "slug": "qwen-ai-platform-qwen-plus-2025-04-28",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 0.287,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-07-14",
+  "slug": "qwen-ai-platform-qwen-plus-2025-07-14",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.115,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen-plus-2025-07-14",
+  "slug": "qwen-ai-platform-qwen-plus-2025-07-14",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 0.287,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.7-max",
+  "slug": "qwen-ai-platform-qwen3-7-max",
+  "field": "price_in_per_1m",
+  "old": 2.5,
+  "new": 1.65,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.7-max",
+  "slug": "qwen-ai-platform-qwen3-7-max",
+  "field": "price_out_per_1m",
+  "old": 7.5,
+  "new": 4.951,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.7-max",
+  "slug": "qwen-ai-platform-qwen3-7-max",
+  "field": "price_cache_read_per_1m",
+  "old": 0.5,
+  "new": 0.33,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.8-omni-flash",
+  "slug": "qwen-ai-platform-qwen3-8-omni-flash",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.113,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.8-omni-flash",
+  "slug": "qwen-ai-platform-qwen3-8-omni-flash",
+  "field": "price_out_per_1m",
+  "old": 0.47,
+  "new": 0.382,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwen_ai_platform/qwen3.8-omni-flash",
+  "slug": "qwen-ai-platform-qwen3-8-omni-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.016,
+  "new": 0.014,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwencloud/deepseek-v4-flash-0731",
+  "slug": "qwencloud-deepseek-v4-flash-0731",
+  "field": "price_in_per_1m",
+  "old": 0.2,
+  "new": 0.44,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwencloud/deepseek-v4-flash-0731",
+  "slug": "qwencloud-deepseek-v4-flash-0731",
+  "field": "price_out_per_1m",
+  "old": 0.4,
+  "new": 1.32,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-09",
+  "model_id": "qwencloud/deepseek-v4-flash-0731",
+  "slug": "qwencloud-deepseek-v4-flash-0731",
+  "field": "price_cache_read_per_1m",
+  "old": 0.04,
+  "new": 0.044,
+  "direction": "increase"
  }
 ]
