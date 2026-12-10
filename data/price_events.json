@@ -1402,5 +1402,32 @@
   "old": 0.04,
   "new": 0.044,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-10",
+  "model_id": "together_ai/zai-org/GLM-5.3",
+  "slug": "together-ai-zai-org-glm-5-3",
+  "field": "price_in_per_1m",
+  "old": 1.4,
+  "new": 1.26,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-10",
+  "model_id": "together_ai/zai-org/GLM-5.3",
+  "slug": "together-ai-zai-org-glm-5-3",
+  "field": "price_out_per_1m",
+  "old": 4.4,
+  "new": 3.96,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-10",
+  "model_id": "together_ai/zai-org/GLM-5.3",
+  "slug": "together-ai-zai-org-glm-5-3",
+  "field": "price_cache_read_per_1m",
+  "old": 0.26,
+  "new": 0.234,
+  "direction": "drop"
  }
 ]
