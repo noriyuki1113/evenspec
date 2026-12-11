@@ -1429,5 +1429,32 @@
   "old": 0.26,
   "new": 0.234,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-11",
+  "model_id": "databricks/databricks-kimi-k3-1-pro-fast",
+  "slug": "databricks-databricks-kimi-k3-1-pro-fast",
+  "field": "price_in_per_1m",
+  "old": 1.99997,
+  "new": 3.99994,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-11",
+  "model_id": "databricks/databricks-kimi-k3-1-pro-fast",
+  "slug": "databricks-databricks-kimi-k3-1-pro-fast",
+  "field": "price_out_per_1m",
+  "old": 9.99999,
+  "new": 19.99998,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-11",
+  "model_id": "databricks/databricks-kimi-k3-1-pro-fast",
+  "slug": "databricks-databricks-kimi-k3-1-pro-fast",
+  "field": "price_cache_read_per_1m",
+  "old": 0.19999,
+  "new": 0.39998,
+  "direction": "increase"
  }
 ]
