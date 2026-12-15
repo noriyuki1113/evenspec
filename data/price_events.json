@@ -1456,5 +1456,743 @@
   "old": 0.19999,
   "new": 0.39998,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-flash-0731",
+  "slug": "empiriolabs-deepseek-v4-flash-0731",
+  "field": "price_in_per_1m",
+  "old": 0.424,
+  "new": 0.44,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-flash-0731",
+  "slug": "empiriolabs-deepseek-v4-flash-0731",
+  "field": "price_out_per_1m",
+  "old": 1.272,
+  "new": 1.32,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-flash-0731:variant1",
+  "slug": "empiriolabs-deepseek-v4-flash-0731-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.44,
+  "new": 0.48,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-flash-0731:variant1",
+  "slug": "empiriolabs-deepseek-v4-flash-0731-variant1",
+  "field": "price_out_per_1m",
+  "old": 1.32,
+  "new": 1.44,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro",
+  "slug": "empiriolabs-deepseek-v4-pro",
+  "field": "price_in_per_1m",
+  "old": 1.65,
+  "new": 1.74,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro",
+  "slug": "empiriolabs-deepseek-v4-pro",
+  "field": "price_out_per_1m",
+  "old": 3.3,
+  "new": 3.48,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant1",
+  "slug": "empiriolabs-deepseek-v4-pro-variant1",
+  "field": "price_in_per_1m",
+  "old": 2.4,
+  "new": 2.55,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant1",
+  "slug": "empiriolabs-deepseek-v4-pro-variant1",
+  "field": "price_out_per_1m",
+  "old": 4.8,
+  "new": 5.1,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant2",
+  "slug": "empiriolabs-deepseek-v4-pro-variant2",
+  "field": "price_in_per_1m",
+  "old": 1.65,
+  "new": 1.7,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant2",
+  "slug": "empiriolabs-deepseek-v4-pro-variant2",
+  "field": "price_out_per_1m",
+  "old": 3.301,
+  "new": 3.4,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant2",
+  "slug": "empiriolabs-deepseek-v4-pro-variant2",
+  "field": "price_cache_read_per_1m",
+  "old": 0.138,
+  "new": 0.15,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant3",
+  "slug": "empiriolabs-deepseek-v4-pro-variant3",
+  "field": "price_in_per_1m",
+  "old": 2.4,
+  "new": 2.55,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/deepseek-v4-pro:variant3",
+  "slug": "empiriolabs-deepseek-v4-pro-variant3",
+  "field": "price_out_per_1m",
+  "old": 4.8,
+  "new": 5.1,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/fugu-ultra-v1-0",
+  "slug": "empiriolabs-fugu-ultra-v1-0",
+  "field": "price_in_per_1m",
+  "old": 7.5,
+  "new": 5.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/fugu-ultra-v1-0",
+  "slug": "empiriolabs-fugu-ultra-v1-0",
+  "field": "price_out_per_1m",
+  "old": 45.0,
+  "new": 30.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/fugu-ultra-v1-0",
+  "slug": "empiriolabs-fugu-ultra-v1-0",
+  "field": "price_cache_read_per_1m",
+  "old": 1.5,
+  "new": 0.5,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-1",
+  "slug": "empiriolabs-glm-5-1",
+  "field": "price_in_per_1m",
+  "old": 0.825,
+  "new": 0.99,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-1",
+  "slug": "empiriolabs-glm-5-1",
+  "field": "price_out_per_1m",
+  "old": 3.301,
+  "new": 3.8,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-1",
+  "slug": "empiriolabs-glm-5-1",
+  "field": "price_cache_read_per_1m",
+  "old": 0.165,
+  "new": 0.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-2:variant1",
+  "slug": "empiriolabs-glm-5-2-variant1",
+  "field": "price_in_per_1m",
+  "old": 1.1,
+  "new": 1.2,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-2:variant1",
+  "slug": "empiriolabs-glm-5-2-variant1",
+  "field": "price_out_per_1m",
+  "old": 3.851,
+  "new": 4.1,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-2:variant1",
+  "slug": "empiriolabs-glm-5-2-variant1",
+  "field": "price_cache_read_per_1m",
+  "old": 0.275,
+  "new": 0.29,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-2:variant2",
+  "slug": "empiriolabs-glm-5-2-variant2",
+  "field": "price_in_per_1m",
+  "old": 1.4,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/glm-5-2:variant2",
+  "slug": "empiriolabs-glm-5-2-variant2",
+  "field": "price_out_per_1m",
+  "old": 4.4,
+  "new": 4.7,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-6",
+  "slug": "empiriolabs-kimi-k2-6",
+  "field": "price_in_per_1m",
+  "old": 0.8939,
+  "new": 0.95,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-6",
+  "slug": "empiriolabs-kimi-k2-6",
+  "field": "price_out_per_1m",
+  "old": 3.7131,
+  "new": 4.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-6",
+  "slug": "empiriolabs-kimi-k2-6",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1788,
+  "new": 0.19,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-7-code:variant1",
+  "slug": "empiriolabs-kimi-k2-7-code-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.8939,
+  "new": 0.93,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-7-code:variant1",
+  "slug": "empiriolabs-kimi-k2-7-code-variant1",
+  "field": "price_out_per_1m",
+  "old": 3.7131,
+  "new": 3.9,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k2-7-code:variant1",
+  "slug": "empiriolabs-kimi-k2-7-code-variant1",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1788,
+  "new": 0.19,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/kimi-k3-1-pro",
+  "slug": "empiriolabs-kimi-k3-1-pro",
+  "field": "price_cache_read_per_1m",
+  "old": 1.8,
+  "new": 0.184,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/mistral-small-4",
+  "slug": "empiriolabs-mistral-small-4",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.188,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/mistral-small-4",
+  "slug": "empiriolabs-mistral-small-4",
+  "field": "price_out_per_1m",
+  "old": 0.6,
+  "new": 0.75,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-lite-1-0",
+  "slug": "empiriolabs-nova-lite-1-0",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0386,
+  "new": 0.018,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-lite-2",
+  "slug": "empiriolabs-nova-lite-2",
+  "field": "price_in_per_1m",
+  "old": 0.38,
+  "new": 0.36,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-lite-2",
+  "slug": "empiriolabs-nova-lite-2",
+  "field": "price_out_per_1m",
+  "old": 3.16,
+  "new": 3.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-lite-2",
+  "slug": "empiriolabs-nova-lite-2",
+  "field": "price_cache_read_per_1m",
+  "old": 0.2128,
+  "new": 0.1,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-micro-1-0",
+  "slug": "empiriolabs-nova-micro-1-0",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0224,
+  "new": 0.011,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-pro-1-0",
+  "slug": "empiriolabs-nova-pro-1-0",
+  "field": "price_in_per_1m",
+  "old": 2.4,
+  "new": 0.9,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/nova-pro-1-0",
+  "slug": "empiriolabs-nova-pro-1-0",
+  "field": "price_out_per_1m",
+  "old": 9.6,
+  "new": 3.6,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-122b-a10b",
+  "slug": "empiriolabs-qwen3-5-122b-a10b",
+  "field": "price_in_per_1m",
+  "old": 0.115,
+  "new": 0.17,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-122b-a10b",
+  "slug": "empiriolabs-qwen3-5-122b-a10b",
+  "field": "price_out_per_1m",
+  "old": 0.917,
+  "new": 1.35,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-27b",
+  "slug": "empiriolabs-qwen3-5-27b",
+  "field": "price_in_per_1m",
+  "old": 0.086,
+  "new": 0.13,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-27b",
+  "slug": "empiriolabs-qwen3-5-27b",
+  "field": "price_out_per_1m",
+  "old": 0.688,
+  "new": 1.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-397b-a17b",
+  "slug": "empiriolabs-qwen3-5-397b-a17b",
+  "field": "price_in_per_1m",
+  "old": 0.172,
+  "new": 0.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-397b-a17b",
+  "slug": "empiriolabs-qwen3-5-397b-a17b",
+  "field": "price_out_per_1m",
+  "old": 1.032,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-flash:variant1",
+  "slug": "empiriolabs-qwen3-5-flash-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.029,
+  "new": 0.033,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-flash:variant1",
+  "slug": "empiriolabs-qwen3-5-flash-variant1",
+  "field": "price_out_per_1m",
+  "old": 0.287,
+  "new": 0.32,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-omni-flash",
+  "slug": "empiriolabs-qwen3-5-omni-flash",
+  "field": "price_in_per_1m",
+  "old": 0.8,
+  "new": 0.4,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-omni-flash",
+  "slug": "empiriolabs-qwen3-5-omni-flash",
+  "field": "price_out_per_1m",
+  "old": 4.4,
+  "new": 2.2,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-omni-plus",
+  "slug": "empiriolabs-qwen3-5-omni-plus",
+  "field": "price_in_per_1m",
+  "old": 2.8,
+  "new": 1.4,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-omni-plus",
+  "slug": "empiriolabs-qwen3-5-omni-plus",
+  "field": "price_out_per_1m",
+  "old": 16.6,
+  "new": 8.3,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-plus:variant1",
+  "slug": "empiriolabs-qwen3-5-plus-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.115,
+  "new": 0.13,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-5-plus:variant1",
+  "slug": "empiriolabs-qwen3-5-plus-variant1",
+  "field": "price_out_per_1m",
+  "old": 0.688,
+  "new": 0.78,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-27b",
+  "slug": "empiriolabs-qwen3-6-27b",
+  "field": "price_in_per_1m",
+  "old": 0.412564,
+  "new": 0.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-27b",
+  "slug": "empiriolabs-qwen3-6-27b",
+  "field": "price_out_per_1m",
+  "old": 2.475384,
+  "new": 3.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-flash:variant1",
+  "slug": "empiriolabs-qwen3-6-flash-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.165,
+  "new": 0.185,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-flash:variant1",
+  "slug": "empiriolabs-qwen3-6-flash-variant1",
+  "field": "price_out_per_1m",
+  "old": 0.99,
+  "new": 1.1,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-plus:variant1",
+  "slug": "empiriolabs-qwen3-6-plus-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.276,
+  "new": 0.31,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-6-plus:variant1",
+  "slug": "empiriolabs-qwen3-6-plus-variant1",
+  "field": "price_out_per_1m",
+  "old": 1.651,
+  "new": 1.85,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-flash:variant1",
+  "slug": "empiriolabs-qwen3-7-flash-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.028,
+  "new": 0.029,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-flash:variant1",
+  "slug": "empiriolabs-qwen3-7-flash-variant1",
+  "field": "price_out_per_1m",
+  "old": 0.11,
+  "new": 0.12,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-max:variant1",
+  "slug": "empiriolabs-qwen3-7-max-variant1",
+  "field": "price_in_per_1m",
+  "old": 1.65,
+  "new": 1.85,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-max:variant1",
+  "slug": "empiriolabs-qwen3-7-max-variant1",
+  "field": "price_out_per_1m",
+  "old": 4.951,
+  "new": 5.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-plus:variant1",
+  "slug": "empiriolabs-qwen3-7-plus-variant1",
+  "field": "price_in_per_1m",
+  "old": 0.276,
+  "new": 0.31,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-plus:variant1",
+  "slug": "empiriolabs-qwen3-7-plus-variant1",
+  "field": "price_out_per_1m",
+  "old": 1.101,
+  "new": 1.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-7-plus:variant1",
+  "slug": "empiriolabs-qwen3-7-plus-variant1",
+  "field": "price_cache_read_per_1m",
+  "old": 0.056,
+  "new": 0.065,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-8-flash",
+  "slug": "empiriolabs-qwen3-8-flash",
+  "field": "price_in_per_1m",
+  "old": 0.16,
+  "new": 0.15,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-8-max:variant1",
+  "slug": "empiriolabs-qwen3-8-max-variant1",
+  "field": "price_in_per_1m",
+  "old": 1.65,
+  "new": 1.8,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-8-max:variant1",
+  "slug": "empiriolabs-qwen3-8-max-variant1",
+  "field": "price_out_per_1m",
+  "old": 4.951,
+  "new": 5.4,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-8-omni-flash",
+  "slug": "empiriolabs-qwen3-8-omni-flash",
+  "field": "price_in_per_1m",
+  "old": 0.3,
+  "new": 0.15,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/qwen3-8-omni-flash",
+  "slug": "empiriolabs-qwen3-8-omni-flash",
+  "field": "price_out_per_1m",
+  "old": 0.94,
+  "new": 0.47,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-code",
+  "slug": "empiriolabs-seed-2-0-code",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.55,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-code",
+  "slug": "empiriolabs-seed-2-0-code",
+  "field": "price_out_per_1m",
+  "old": 2.4,
+  "new": 3.3,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-lite",
+  "slug": "empiriolabs-seed-2-0-lite",
+  "field": "price_in_per_1m",
+  "old": 0.31,
+  "new": 0.27,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-lite",
+  "slug": "empiriolabs-seed-2-0-lite",
+  "field": "price_out_per_1m",
+  "old": 2.5,
+  "new": 2.15,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-mini",
+  "slug": "empiriolabs-seed-2-0-mini",
+  "field": "price_in_per_1m",
+  "old": 0.12,
+  "new": 0.11,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-mini",
+  "slug": "empiriolabs-seed-2-0-mini",
+  "field": "price_out_per_1m",
+  "old": 0.5,
+  "new": 0.44,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-pro",
+  "slug": "empiriolabs-seed-2-0-pro",
+  "field": "price_in_per_1m",
+  "old": 0.63,
+  "new": 0.55,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-0-pro",
+  "slug": "empiriolabs-seed-2-0-pro",
+  "field": "price_out_per_1m",
+  "old": 3.79,
+  "new": 3.3,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-1-turbo",
+  "slug": "empiriolabs-seed-2-1-turbo",
+  "field": "price_in_per_1m",
+  "old": 0.63,
+  "new": 0.55,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-15",
+  "model_id": "empiriolabs/seed-2-1-turbo",
+  "slug": "empiriolabs-seed-2-1-turbo",
+  "field": "price_out_per_1m",
+  "old": 3.13,
+  "new": 2.75,
+  "direction": "drop"
  }
 ]
