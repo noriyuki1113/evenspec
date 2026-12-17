@@ -2194,5 +2194,95 @@
   "old": 3.13,
   "new": 2.75,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "slug": "baseten-deepseek-ai-deepseek-v4-1-flash-1214",
+  "field": "price_in_per_1m",
+  "old": 0.3,
+  "new": 0.25,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "slug": "baseten-deepseek-ai-deepseek-v4-1-flash-1214",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 1.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "slug": "baseten-deepseek-ai-deepseek-v4-1-flash-1214",
+  "field": "price_cache_read_per_1m",
+  "old": 0.007,
+  "new": 0.005,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "meta/muse-ember-1.1",
+  "slug": "meta-muse-ember-1-1",
+  "field": "price_in_per_1m",
+  "old": 0.0,
+  "new": 0.07,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "meta/muse-ember-1.1",
+  "slug": "meta-muse-ember-1-1",
+  "field": "price_out_per_1m",
+  "old": 0.0,
+  "new": 0.35,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "meta/muse-ember-1.1",
+  "slug": "meta-muse-ember-1-1",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0,
+  "new": 0.002,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "sail/moonshotai/Kimi-K3",
+  "slug": "sail-moonshotai-kimi-k3",
+  "field": "price_in_per_1m",
+  "old": 2.5,
+  "new": 1.5,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "sail/moonshotai/Kimi-K3",
+  "slug": "sail-moonshotai-kimi-k3",
+  "field": "price_out_per_1m",
+  "old": 12.5,
+  "new": 10.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "sail/moonshotai/Kimi-K3",
+  "slug": "sail-moonshotai-kimi-k3",
+  "field": "price_cache_read_per_1m",
+  "old": 0.25,
+  "new": 0.2,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-17",
+  "model_id": "sail/zai-org/GLM-5.3-Flash",
+  "slug": "sail-zai-org-glm-5-3-flash",
+  "field": "price_out_per_1m",
+  "old": 0.35,
+  "new": 0.5,
+  "direction": "increase"
  }
 ]
