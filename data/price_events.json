@@ -2320,5 +2320,59 @@
   "old": 0.75,
   "new": 0.775,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/databricks-deepseek-v4-1-flash-1214",
+  "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
+  "field": "price_in_per_1m",
+  "old": 0.3,
+  "new": 0.24997,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/databricks-deepseek-v4-1-flash-1214",
+  "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 1.00002,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/databricks-deepseek-v4-1-flash-1214",
+  "slug": "databricks-databricks-deepseek-v4-1-flash-1214",
+  "field": "price_cache_read_per_1m",
+  "old": 0.006,
+  "new": 0.00497,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/system.ai.gpt-6-3-astra",
+  "slug": "databricks-system-ai-gpt-6-3-astra",
+  "field": "price_in_per_1m",
+  "old": 8.0,
+  "new": 8.00002,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/system.ai.gpt-6-3-astra",
+  "slug": "databricks-system-ai-gpt-6-3-astra",
+  "field": "price_out_per_1m",
+  "old": 40.0,
+  "new": 40.00003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-19",
+  "model_id": "databricks/system.ai.gpt-6-3-astra",
+  "slug": "databricks-system-ai-gpt-6-3-astra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.4,
+  "new": 0.39998,
+  "direction": "drop"
  }
 ]
