@@ -2374,5 +2374,86 @@
   "old": 0.4,
   "new": 0.39998,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/apac/gpt-6.3-astra",
+  "slug": "azure-apac-gpt-6-3-astra",
+  "field": "price_in_per_1m",
+  "old": 8.8,
+  "new": 9.6,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/apac/gpt-6.3-astra",
+  "slug": "azure-apac-gpt-6-3-astra",
+  "field": "price_out_per_1m",
+  "old": 44.0,
+  "new": 48.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/apac/gpt-6.3-astra",
+  "slug": "azure-apac-gpt-6-3-astra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.44,
+  "new": 0.48,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/eu/gpt-6.3-astra",
+  "slug": "azure-eu-gpt-6-3-astra",
+  "field": "price_in_per_1m",
+  "old": 8.8,
+  "new": 9.6,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/eu/gpt-6.3-astra",
+  "slug": "azure-eu-gpt-6-3-astra",
+  "field": "price_out_per_1m",
+  "old": 44.0,
+  "new": 48.0,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "azure/eu/gpt-6.3-astra",
+  "slug": "azure-eu-gpt-6-3-astra",
+  "field": "price_cache_read_per_1m",
+  "old": 0.44,
+  "new": 0.48,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+  "slug": "fireworks-ai-accounts-fireworks-routers-glm-5p3-flash-ultrafast",
+  "field": "price_in_per_1m",
+  "old": 0.15,
+  "new": 0.375,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+  "slug": "fireworks-ai-accounts-fireworks-routers-glm-5p3-flash-ultrafast",
+  "field": "price_out_per_1m",
+  "old": 0.5,
+  "new": 1.25,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-22",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+  "slug": "fireworks-ai-accounts-fireworks-routers-glm-5p3-flash-ultrafast",
+  "field": "price_cache_read_per_1m",
+  "old": 0.03,
+  "new": 0.075,
+  "direction": "increase"
  }
 ]
