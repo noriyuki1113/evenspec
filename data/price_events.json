@@ -2455,5 +2455,122 @@
   "old": 0.03,
   "new": 0.075,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-opus-5-6",
+  "slug": "databricks-system-ai-claude-opus-5-6",
+  "field": "price_in_per_1m",
+  "old": 4.0,
+  "new": 4.00001,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-opus-5-6",
+  "slug": "databricks-system-ai-claude-opus-5-6",
+  "field": "price_out_per_1m",
+  "old": 20.0,
+  "new": 19.99998,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-opus-5-6",
+  "slug": "databricks-system-ai-claude-opus-5-6",
+  "field": "price_cache_read_per_1m",
+  "old": 0.2,
+  "new": 0.19999,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-sonnet-5-6",
+  "slug": "databricks-system-ai-claude-sonnet-5-6",
+  "field": "price_in_per_1m",
+  "old": 2.0,
+  "new": 1.99997,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-sonnet-5-6",
+  "slug": "databricks-system-ai-claude-sonnet-5-6",
+  "field": "price_out_per_1m",
+  "old": 10.0,
+  "new": 9.99999,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.claude-sonnet-5-6",
+  "slug": "databricks-system-ai-claude-sonnet-5-6",
+  "field": "price_cache_read_per_1m",
+  "old": 0.1,
+  "new": 0.10003,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.gemini-helium",
+  "slug": "databricks-system-ai-gemini-helium",
+  "field": "price_in_per_1m",
+  "old": 1.5,
+  "new": 1.50002,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.gemini-helium",
+  "slug": "databricks-system-ai-gemini-helium",
+  "field": "price_out_per_1m",
+  "old": 7.5,
+  "new": 7.50002,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "databricks/system.ai.gemini-helium",
+  "slug": "databricks-system-ai-gemini-helium",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.07498,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+  "slug": "fireworks-ai-accounts-fireworks-routers-deepseek-v4p1-flash-1214-flex",
+  "field": "price_out_per_1m",
+  "old": 0.3,
+  "new": 0.6,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+  "slug": "fireworks-ai-accounts-fireworks-routers-deepseek-v4p1-flash-1214-flex",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0015,
+  "new": 0.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+  "slug": "fireworks-ai-accounts-fireworks-routers-deepseek-v4p1-flash-1214-flex-spot",
+  "field": "price_out_per_1m",
+  "old": 0.15,
+  "new": 0.3,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-23",
+  "model_id": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+  "slug": "fireworks-ai-accounts-fireworks-routers-deepseek-v4p1-flash-1214-flex-spot",
+  "field": "price_cache_read_per_1m",
+  "old": 0.00075,
+  "new": 0.0,
+  "direction": "drop"
  }
 ]
