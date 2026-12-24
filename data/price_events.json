@@ -2572,5 +2572,194 @@
   "old": 0.00075,
   "new": 0.0,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash",
+  "slug": "coralbricks-deepseek-v4-1-flash",
+  "field": "price_in_per_1m",
+  "old": 0.01,
+  "new": 0.19,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash",
+  "slug": "coralbricks-deepseek-v4-1-flash",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 0.6,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash",
+  "slug": "coralbricks-deepseek-v4-1-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0,
+  "new": 0.008,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast",
+  "field": "price_in_per_1m",
+  "old": 0.01,
+  "new": 0.325,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 1.3,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0,
+  "new": 0.0065,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast-fp4",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast-fp4",
+  "field": "price_in_per_1m",
+  "old": 0.01,
+  "new": 0.325,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast-fp4",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast-fp4",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 1.3,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "coralbricks/deepseek-v4.1-flash-fast-fp4",
+  "slug": "coralbricks-deepseek-v4-1-flash-fast-fp4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0,
+  "new": 0.0065,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "mistral/zai-glm-5-4",
+  "slug": "mistral-zai-glm-5-4",
+  "field": "price_cache_read_per_1m",
+  "old": 0.14,
+  "new": 0.18,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/Qwen/Qwen3.8-27B",
+  "slug": "wandb-qwen-qwen3-8-27b",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.2,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/Qwen/Qwen3.8-27B",
+  "slug": "wandb-qwen-qwen3-8-27b",
+  "field": "price_out_per_1m",
+  "old": 3.0,
+  "new": 1.25,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4-Flash-0731",
+  "slug": "wandb-deepseek-ai-deepseek-v4-flash-0731",
+  "field": "price_in_per_1m",
+  "old": 0.13,
+  "new": 0.06,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4-Flash-0731",
+  "slug": "wandb-deepseek-ai-deepseek-v4-flash-0731",
+  "field": "price_out_per_1m",
+  "old": 0.27,
+  "new": 0.18,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4-Flash-0731",
+  "slug": "wandb-deepseek-ai-deepseek-v4-flash-0731",
+  "field": "price_cache_read_per_1m",
+  "old": 0.05,
+  "new": 0.015,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "slug": "wandb-deepseek-ai-deepseek-v4-pro-0813",
+  "field": "price_in_per_1m",
+  "old": 1.31,
+  "new": 1.27,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "slug": "wandb-deepseek-ai-deepseek-v4-1-flash-1017",
+  "field": "price_out_per_1m",
+  "old": 1.2,
+  "new": 0.6,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+  "slug": "wandb-nvidia-nvidia-nemotron-3-5-lightning-30b-a3b",
+  "field": "price_in_per_1m",
+  "old": 0.07,
+  "new": 0.05,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+  "slug": "wandb-nvidia-nvidia-nemotron-3-5-lightning-30b-a3b",
+  "field": "price_out_per_1m",
+  "old": 0.2,
+  "new": 0.16,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+  "slug": "wandb-nvidia-nvidia-nemotron-3-5-lightning-30b-a3b",
+  "field": "price_cache_read_per_1m",
+  "old": 0.04,
+  "new": 0.01,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-24",
+  "model_id": "wandb/reflection/Beam-1.0-501B-A23B",
+  "slug": "wandb-reflection-beam-1-0-501b-a23b",
+  "field": "price_in_per_1m",
+  "old": 0.3,
+  "new": 0.26,
+  "direction": "drop"
  }
 ]
