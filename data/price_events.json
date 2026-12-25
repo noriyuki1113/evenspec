@@ -2761,5 +2761,284 @@
   "old": 0.3,
   "new": 0.26,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "empiriolabs/deepseek-v4-1-flash-1017",
+  "slug": "empiriolabs-deepseek-v4-1-flash-1017",
+  "field": "price_cache_read_per_1m",
+  "old": 0.02,
+  "new": 0.006,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "empiriolabs/perplexity-advanced-deep-research",
+  "slug": "empiriolabs-perplexity-advanced-deep-research",
+  "field": "price_in_per_1m",
+  "old": 12.0,
+  "new": 3.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "empiriolabs/perplexity-advanced-deep-research",
+  "slug": "empiriolabs-perplexity-advanced-deep-research",
+  "field": "price_out_per_1m",
+  "old": 60.0,
+  "new": 12.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "empiriolabs/perplexity-deep-research",
+  "slug": "empiriolabs-perplexity-deep-research",
+  "field": "price_in_per_1m",
+  "old": 4.8,
+  "new": 3.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "empiriolabs/perplexity-deep-research",
+  "slug": "empiriolabs-perplexity-deep-research",
+  "field": "price_out_per_1m",
+  "old": 19.0,
+  "new": 12.0,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro",
+  "field": "price_in_per_1m",
+  "old": 1.72,
+  "new": 1.7,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro",
+  "field": "price_out_per_1m",
+  "old": 5.15,
+  "new": 3.4,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro",
+  "field": "price_cache_read_per_1m",
+  "old": 0.17,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro-0813",
+  "field": "price_in_per_1m",
+  "old": 1.72,
+  "new": 1.7,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro-0813",
+  "field": "price_out_per_1m",
+  "old": 5.15,
+  "new": 3.4,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-pro-0813",
+  "field": "price_cache_read_per_1m",
+  "old": 0.17,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-1-flash",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-1-flash",
+  "field": "price_out_per_1m",
+  "old": 1.6,
+  "new": 0.39,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash",
+  "slug": "inferenceapis-deepseek-ai-deepseek-v4-1-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.01,
+  "new": 0.004,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-flash",
+  "slug": "inferenceapis-deepseek-flash",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-flash",
+  "slug": "inferenceapis-deepseek-flash",
+  "field": "price_out_per_1m",
+  "old": 1.6,
+  "new": 0.39,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-flash",
+  "slug": "inferenceapis-deepseek-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.01,
+  "new": 0.004,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4-pro",
+  "slug": "inferenceapis-deepseek-v4-pro",
+  "field": "price_in_per_1m",
+  "old": 1.72,
+  "new": 1.7,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4-pro",
+  "slug": "inferenceapis-deepseek-v4-pro",
+  "field": "price_out_per_1m",
+  "old": 5.15,
+  "new": 3.4,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4-pro",
+  "slug": "inferenceapis-deepseek-v4-pro",
+  "field": "price_cache_read_per_1m",
+  "old": 0.17,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4.1-flash",
+  "slug": "inferenceapis-deepseek-v4-1-flash",
+  "field": "price_in_per_1m",
+  "old": 0.4,
+  "new": 0.13,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4.1-flash",
+  "slug": "inferenceapis-deepseek-v4-1-flash",
+  "field": "price_out_per_1m",
+  "old": 1.6,
+  "new": 0.39,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/deepseek-v4.1-flash",
+  "slug": "inferenceapis-deepseek-v4-1-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.01,
+  "new": 0.004,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/glm-5.3",
+  "slug": "inferenceapis-glm-5-3",
+  "field": "price_in_per_1m",
+  "old": 1.82,
+  "new": 1.64,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/glm-5.3",
+  "slug": "inferenceapis-glm-5-3",
+  "field": "price_out_per_1m",
+  "old": 5.72,
+  "new": 5.15,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/gpt-oss-120b",
+  "slug": "inferenceapis-gpt-oss-120b",
+  "field": "price_in_per_1m",
+  "old": 0.2,
+  "new": 0.05,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/gpt-oss-120b",
+  "slug": "inferenceapis-gpt-oss-120b",
+  "field": "price_out_per_1m",
+  "old": 0.8,
+  "new": 0.22,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/openai/gpt-oss-120b",
+  "slug": "inferenceapis-openai-gpt-oss-120b",
+  "field": "price_in_per_1m",
+  "old": 0.2,
+  "new": 0.05,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/openai/gpt-oss-120b",
+  "slug": "inferenceapis-openai-gpt-oss-120b",
+  "field": "price_out_per_1m",
+  "old": 0.8,
+  "new": 0.22,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/zai-org/GLM-5.3",
+  "slug": "inferenceapis-zai-org-glm-5-3",
+  "field": "price_in_per_1m",
+  "old": 1.82,
+  "new": 1.64,
+  "direction": "drop"
+ },
+ {
+  "date": "2026-12-25",
+  "model_id": "inferenceapis/zai-org/GLM-5.3",
+  "slug": "inferenceapis-zai-org-glm-5-3",
+  "field": "price_out_per_1m",
+  "old": 5.72,
+  "new": 5.15,
+  "direction": "drop"
  }
 ]
