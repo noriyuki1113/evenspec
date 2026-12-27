@@ -3121,5 +3121,14 @@
   "old": 0.44,
   "new": 0.55,
   "direction": "increase"
+ },
+ {
+  "date": "2026-12-27",
+  "model_id": "empiriolabs/kimi-k2-7-code",
+  "slug": "empiriolabs-kimi-k2-7-code",
+  "field": "price_cache_read_per_1m",
+  "old": 0.22,
+  "new": 0.19,
+  "direction": "drop"
  }
 ]
