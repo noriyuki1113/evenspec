@@ -3130,5 +3130,32 @@
   "old": 0.22,
   "new": 0.19,
   "direction": "drop"
+ },
+ {
+  "date": "2026-12-28",
+  "model_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+  "slug": "together-ai-deepseek-ai-deepseek-v4-1-flash-1214-spot",
+  "field": "price_in_per_1m",
+  "old": 0.06,
+  "new": 0.075,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-28",
+  "model_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+  "slug": "together-ai-deepseek-ai-deepseek-v4-1-flash-1214-spot",
+  "field": "price_out_per_1m",
+  "old": 0.24,
+  "new": 0.3,
+  "direction": "increase"
+ },
+ {
+  "date": "2026-12-28",
+  "model_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+  "slug": "together-ai-deepseek-ai-deepseek-v4-1-flash-1214-spot",
+  "field": "price_cache_read_per_1m",
+  "old": 0.0012,
+  "new": 0.0015,
+  "direction": "increase"
  }
 ]
