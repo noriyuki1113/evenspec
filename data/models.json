@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30",
- "count": 5025,
+ "generated_at": "2026-12-31",
+ "count": 5034,
  "models": [
   {
    "id": "abliteration/abliterated-model",
@@ -202,8 +202,8 @@
    "source_url": "https://api.aiand.com/v1/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -282,8 +282,8 @@
    "source_url": "https://api.aiand.com/v1/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -767,8 +767,8 @@
    "source_url": "https://aihubmix.com/api/v1/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -992,8 +992,8 @@
    "source_url": "https://aihubmix.com/api/v1/models",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -1012,8 +1012,8 @@
    "source_url": "https://aihubmix.com/api/v1/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -9267,8 +9267,8 @@
    "source_url": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -10472,8 +10472,8 @@
    "source_url": "https://inference.baseten.co/v1/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -26862,8 +26862,8 @@
    "source_url": "https://clfaigateway.dev/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -27087,8 +27087,8 @@
    "source_url": null,
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -28002,8 +28002,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "qwen/qwen4-35b-a3b",
-    "price_in_per_1m": 0.06,
-    "price_out_per_1m": 0.36,
+    "price_in_per_1m": 0.02,
+    "price_out_per_1m": 0.15,
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
    }
   },
@@ -28137,8 +28137,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -28157,8 +28157,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -28362,8 +28362,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "reflection/beam-1.0-501b-a23b",
-    "price_in_per_1m": 0.125,
-    "price_out_per_1m": 0.4,
+    "price_in_per_1m": 0.26,
+    "price_out_per_1m": 1.0,
     "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"
    }
   },
@@ -28572,8 +28572,8 @@
    "source_url": "https://www.crusoe.ai/cloud/pricing",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -29007,8 +29007,8 @@
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -32347,8 +32347,8 @@
    "source_url": "https://deepinfra.com/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -32572,8 +32572,8 @@
    "source_url": "https://deepinfra.com/pricing",
    "openrouter": {
     "id": "google/gemma-3-4b-it",
-    "price_in_per_1m": 0.05,
-    "price_out_per_1m": 0.1,
+    "price_in_per_1m": 0.04,
+    "price_out_per_1m": 0.05,
     "url": "https://openrouter.ai/google/gemma-3-4b-it"
    }
   },
@@ -32592,8 +32592,8 @@
    "source_url": "https://deepinfra.com/pricing",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -32612,8 +32612,8 @@
    "source_url": "https://deepinfra.com/pricing",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -33682,8 +33682,8 @@
    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -33902,8 +33902,8 @@
    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -34017,8 +34017,8 @@
    "source_url": "https://empiriolabs.ai/models/deepseek-v4-pro",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -35312,8 +35312,8 @@
    "source_url": "https://empiriolabs.ai/models/qwen4-35b-a3b",
    "openrouter": {
     "id": "qwen/qwen4-35b-a3b",
-    "price_in_per_1m": 0.06,
-    "price_out_per_1m": 0.36,
+    "price_in_per_1m": 0.02,
+    "price_out_per_1m": 0.15,
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
    }
   },
@@ -36882,8 +36882,8 @@
    "source_url": "https://api.fireworks.ai/v1/serverless/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -37843,6 +37843,21 @@
    "openrouter": null
   },
   {
+   "id": "fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash",
+   "slug": "fireworks-ai-accounts-fireworks-models-kimi-k3p2-flash",
+   "name": "kimi-k3p2-flash",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.3,
+   "price_out_per_1m": 1.2,
+   "price_cache_read_per_1m": 0.006,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
    "id": "fireworks_ai/accounts/fireworks/models/llama-guard-2-8b",
    "slug": "fireworks-ai-accounts-fireworks-models-llama-guard-2-8b",
    "name": "llama-guard-2-8b",
@@ -38738,6 +38753,21 @@
    "price_in_per_1m": 0.6,
    "price_out_per_1m": 2.4,
    "price_cache_read_per_1m": 0.12,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
+   "id": "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl",
+   "slug": "fireworks-ai-accounts-fireworks-models-nemotron-3p5-super-vl",
+   "name": "nemotron-3p5-super-vl",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.2,
+   "price_out_per_1m": 0.5,
+   "price_cache_read_per_1m": 0.04,
    "price_cache_create_per_1m": null,
    "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
    "openrouter": null
@@ -39787,8 +39817,8 @@
    "source_url": null,
    "openrouter": {
     "id": "qwen/qwen3-30b-a3b-instruct-2507",
-    "price_in_per_1m": 0.09,
-    "price_out_per_1m": 0.3,
+    "price_in_per_1m": 0.1,
+    "price_out_per_1m": 0.32,
     "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
    }
   },
@@ -40287,6 +40317,21 @@
    "max_output": 1048576,
    "price_in_per_1m": 0.15,
    "price_out_per_1m": 0.5,
+   "price_cache_read_per_1m": 0.03,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://docs.fireworks.ai/serverless/pricing.md",
+   "openrouter": null
+  },
+  {
+   "id": "fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash",
+   "slug": "fireworks-ai-accounts-fireworks-models-ultramarine-1p5-flash",
+   "name": "ultramarine-1p5-flash",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.3,
+   "price_out_per_1m": 1.0,
    "price_cache_read_per_1m": 0.03,
    "price_cache_create_per_1m": null,
    "source_url": "https://docs.fireworks.ai/serverless/pricing.md",
@@ -41073,6 +41118,21 @@
    "openrouter": null
   },
   {
+   "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex",
+   "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3p1-pro-flex",
+   "name": "kimi-k3p1-pro-flex",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": 131072,
+   "price_in_per_1m": 1.0,
+   "price_out_per_1m": 5.0,
+   "price_cache_read_per_1m": 0.1,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
    "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
    "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3p1-pro-spot",
    "name": "kimi-k3p1-pro-spot",
@@ -41128,6 +41188,51 @@
    "price_in_per_1m": 1.25,
    "price_out_per_1m": 6.25,
    "price_cache_read_per_1m": 0.125,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
+   "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex",
+   "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3p2-flash-flex",
+   "name": "kimi-k3p2-flash-flex",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.15,
+   "price_out_per_1m": 0.6,
+   "price_cache_read_per_1m": 0.003,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
+   "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot",
+   "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3p2-flash-spot",
+   "name": "kimi-k3p2-flash-spot",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.15,
+   "price_out_per_1m": 0.6,
+   "price_cache_read_per_1m": 0.003,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+   "openrouter": null
+  },
+  {
+   "id": "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us",
+   "slug": "fireworks-ai-accounts-fireworks-routers-kimi-k3p2-flash-us",
+   "name": "kimi-k3p2-flash-us",
+   "provider": "fireworks_ai",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.375,
+   "price_out_per_1m": 1.5,
+   "price_cache_read_per_1m": 0.0075,
    "price_cache_create_per_1m": null,
    "source_url": "https://api.fireworks.ai/v1/serverless/models?format=nested",
    "openrouter": null
@@ -41857,8 +41962,8 @@
    "source_url": "https://api.friendli.ai/serverless/v1/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -43262,8 +43367,8 @@
    "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -43282,8 +43387,8 @@
    "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -46362,8 +46467,8 @@
    "source_url": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -46382,8 +46487,8 @@
    "source_url": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -50487,8 +50592,8 @@
    "source_url": "https://inferenceapis.com/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -50632,8 +50737,8 @@
    "source_url": "https://inferenceapis.com/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -53427,8 +53532,8 @@
    "source_url": "https://docs.libertai.io/apis/text/",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -56447,8 +56552,8 @@
    "source_url": "https://tokenfactory.nebius.com/api/public/models_info",
    "openrouter": {
     "id": "qwen/qwen3-30b-a3b-instruct-2507",
-    "price_in_per_1m": 0.09,
-    "price_out_per_1m": 0.3,
+    "price_in_per_1m": 0.1,
+    "price_out_per_1m": 0.32,
     "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
    }
   },
@@ -56677,8 +56782,8 @@
    "source_url": "https://tokenfactory.nebius.com/api/public/models_info",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -56756,6 +56861,26 @@
    "price_cache_create_per_1m": null,
    "source_url": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai%2FDeepSeek-V4.1-Flash-1017-fast",
    "openrouter": null
+  },
+  {
+   "id": "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "slug": "nebius-deepseek-ai-deepseek-v4-1-flash-1214",
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "provider": "nebius",
+   "mode": "chat",
+   "context": 1048576,
+   "max_output": null,
+   "price_in_per_1m": 0.3,
+   "price_out_per_1m": 1.2,
+   "price_cache_read_per_1m": 0.006,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://tokenfactory.nebius.com/api/public/models_info",
+   "openrouter": {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "price_in_per_1m": 0.15,
+    "price_out_per_1m": 0.6,
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+   }
   },
   {
    "id": "nebius/google/gemma-3-27b-it",
@@ -57837,8 +57962,8 @@
    "source_url": "https://novita.ai/pricing",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -57972,8 +58097,8 @@
    "source_url": "https://novita.ai/pricing",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -57992,8 +58117,8 @@
    "source_url": "https://novita.ai/pricing",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -60293,6 +60418,21 @@
    "openrouter": null
   },
   {
+   "id": "oathbreaker/oathbreaker-muse-glimmer-1.5",
+   "slug": "oathbreaker-oathbreaker-muse-glimmer-1-5",
+   "name": "oathbreaker-muse-glimmer-1.5",
+   "provider": "oathbreaker",
+   "mode": "chat",
+   "context": 131072,
+   "max_output": 20480,
+   "price_in_per_1m": 0.16,
+   "price_out_per_1m": 0.48,
+   "price_cache_read_per_1m": 0.02,
+   "price_cache_create_per_1m": null,
+   "source_url": "https://oathbreaker.ai/models/muse-glimmer-1-5-abliterated",
+   "openrouter": null
+  },
+  {
    "id": "oathbreaker/oathbreaker-qwen4-35b-a3b",
    "slug": "oathbreaker-oathbreaker-qwen4-35b-a3b",
    "name": "oathbreaker-qwen4-35b-a3b",
@@ -61057,8 +61197,8 @@
    "source_url": "https://ollama.com/library/deepseek-v4-pro",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -61547,8 +61687,8 @@
    "source_url": "https://ollama.com/library/deepseek-v4-pro",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -62127,8 +62267,8 @@
    "source_url": "https://opencode.ai/inference/v1/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -63562,8 +63702,8 @@
    "source_url": "https://opencode.ai/inference/go/v1/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -64247,8 +64387,8 @@
    "source_url": "https://openrouter.ai/api/v1/models?output_modalities=all",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -67592,8 +67732,8 @@
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -68247,8 +68387,8 @@
    "source_url": "https://www.qwencloud.com/models",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -70342,8 +70482,8 @@
    "source_url": "https://docs.resetdata.ai/models/overview",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -70647,8 +70787,8 @@
    "source_url": "https://docs.sailresearch.com/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -70882,8 +71022,8 @@
    "source_url": "https://cloud.sambanova.ai/plans/pricing",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -71182,8 +71322,8 @@
    "source_url": null,
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -72112,8 +72252,8 @@
    "source_url": "https://www.streamlake.ai/document/DOC/mgrnm4xm362hvp5wyce",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -72737,8 +72877,8 @@
    "source_url": "https://www.tencentcloud.com/document/product/1300/78937",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -73292,8 +73432,8 @@
    "source_url": "https://serverless.tensormesh.ai/v1/models/openrouter",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -74252,8 +74392,8 @@
    "source_url": "https://api.together.ai/v1/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -74697,8 +74837,8 @@
    "source_url": "https://api.together.ai/v1/models",
    "openrouter": {
     "id": "reflection/beam-1.0-501b-a23b",
-    "price_in_per_1m": 0.125,
-    "price_out_per_1m": 0.4,
+    "price_in_per_1m": 0.26,
+    "price_out_per_1m": 1.0,
     "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"
    }
   },
@@ -79467,8 +79607,8 @@
    "source_url": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -80667,8 +80807,8 @@
    "source_url": "https://wandb.ai/site/pricing/tokens/",
    "openrouter": {
     "id": "qwen/qwen3-30b-a3b-instruct-2507",
-    "price_in_per_1m": 0.09,
-    "price_out_per_1m": 0.3,
+    "price_in_per_1m": 0.1,
+    "price_out_per_1m": 0.32,
     "url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507"
    }
   },
@@ -80767,8 +80907,8 @@
    "source_url": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
    "openrouter": {
     "id": "qwen/qwen4-35b-a3b",
-    "price_in_per_1m": 0.06,
-    "price_out_per_1m": 0.36,
+    "price_in_per_1m": 0.02,
+    "price_out_per_1m": 0.15,
     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
    }
   },
@@ -80842,8 +80982,8 @@
    "source_url": "https://wandb.ai/site/pricing/tokens/",
    "openrouter": {
     "id": "deepseek/deepseek-v4-pro",
-    "price_in_per_1m": 0.9,
-    "price_out_per_1m": 1.7,
+    "price_in_per_1m": 1.3,
+    "price_out_per_1m": 2.6,
     "url": "https://openrouter.ai/deepseek/deepseek-v4-pro"
    }
   },
@@ -80942,8 +81082,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "google/gemma-4-26b-a4b-it",
-    "price_in_per_1m": 0.075,
-    "price_out_per_1m": 0.225,
+    "price_in_per_1m": 0.0455,
+    "price_out_per_1m": 0.221,
     "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it"
    }
   },
@@ -80962,8 +81102,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "google/gemma-4-31b-it",
-    "price_in_per_1m": 0.061,
-    "price_out_per_1m": 0.103,
+    "price_in_per_1m": 0.059,
+    "price_out_per_1m": 0.098,
     "url": "https://openrouter.ai/google/gemma-4-31b-it"
    }
   },
@@ -81222,8 +81362,8 @@
    "source_url": "https://trace.wandb.ai/inference/modelsdev/models",
    "openrouter": {
     "id": "reflection/beam-1.0-501b-a23b",
-    "price_in_per_1m": 0.125,
-    "price_out_per_1m": 0.4,
+    "price_in_per_1m": 0.26,
+    "price_out_per_1m": 1.0,
     "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b"
    }
   },
