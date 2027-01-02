@@ -3949,5 +3949,113 @@
   "old": 0.1,
   "new": 0.2,
   "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "gemini/gemini-3.7-flash",
+  "slug": "gemini-gemini-3-7-flash",
+  "field": "price_in_per_1m",
+  "old": 0.75,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "gemini/gemini-3.7-flash",
+  "slug": "gemini-gemini-3-7-flash",
+  "field": "price_out_per_1m",
+  "old": 3.75,
+  "new": 7.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "gemini/gemini-3.7-flash",
+  "slug": "gemini-gemini-3-7-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.15,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.6-flash",
+  "slug": "opencode-gemini-3-6-flash",
+  "field": "price_in_per_1m",
+  "old": 0.75,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.6-flash",
+  "slug": "opencode-gemini-3-6-flash",
+  "field": "price_out_per_1m",
+  "old": 3.75,
+  "new": 7.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.6-flash",
+  "slug": "opencode-gemini-3-6-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.15,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.7-flash",
+  "slug": "opencode-gemini-3-7-flash",
+  "field": "price_in_per_1m",
+  "old": 0.75,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.7-flash",
+  "slug": "opencode-gemini-3-7-flash",
+  "field": "price_out_per_1m",
+  "old": 3.75,
+  "new": 7.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.7-flash",
+  "slug": "opencode-gemini-3-7-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.15,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.8-flash",
+  "slug": "opencode-gemini-3-8-flash",
+  "field": "price_in_per_1m",
+  "old": 0.75,
+  "new": 1.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.8-flash",
+  "slug": "opencode-gemini-3-8-flash",
+  "field": "price_out_per_1m",
+  "old": 3.75,
+  "new": 7.5,
+  "direction": "increase"
+ },
+ {
+  "date": "2027-01-02",
+  "model_id": "opencode/gemini-3.8-flash",
+  "slug": "opencode-gemini-3-8-flash",
+  "field": "price_cache_read_per_1m",
+  "old": 0.075,
+  "new": 0.15,
+  "direction": "increase"
  }
 ]
